@@ -1,4 +1,4 @@
-# 01 - **Basic Installs**
+# 01 - **Node.js Stack**
 
 
 01.1 **Install Node.js stack using default Ubuntu software repositories**
