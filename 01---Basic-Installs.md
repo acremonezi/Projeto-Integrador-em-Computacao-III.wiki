@@ -1,7 +1,7 @@
 # 01 - **Basic Installs**
 
 
-01.1 **Node.js using default Ubuntu software repositories**
+01.1 **Install Node.js stack using default Ubuntu software repositories**
 
    1. Install Node.js: 
       1. Install: `sudo apt install nodejs`
